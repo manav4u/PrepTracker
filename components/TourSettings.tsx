@@ -48,7 +48,7 @@ export default function TourSettings() {
             }
           }}
         />{" "}
-        Offer a tour on my first visit to each screen
+        Show the Home welcome on my first visit
       </label>
       <div>
         {(Object.keys(TOURS) as TourId[])
