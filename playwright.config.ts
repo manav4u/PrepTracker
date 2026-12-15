@@ -20,7 +20,7 @@ export default defineConfig({
         {
           origin: "http://127.0.0.1:4173",
           localStorage: [
-            { name: "pt_walkthrough_v1", value: '{"prompts":"off"}' },
+            { name: "pt_walkthrough_v2", value: '{"prompts":"off"}' },
           ],
         },
       ],
