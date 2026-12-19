@@ -53,8 +53,7 @@ Derived reading outline. Source text split at semicolons, line breaks and senten
 - Conditional and Total Probabilities, Bayes theorem, Random variables, Discrete Probability Distributions- Binomial, Poisson, Geometric distribution, Continuous Probability Distribution: Normal, standard normal, uniform, exponential distribution.
 - Case Studies: Predicting Customer Churn in Telecom Industry 1.
 - Schaum’s outline of “Probability and Statistics”, Fourth Edition 2.
-- Sheldon M.
-- Ross, “Probability and Statistics for Engineers and Scientists”, Fifth Edition, ELSE- VIER Publication
+- Sheldon M. Ross, “Probability and Statistics for Engineers and Scientists”, Fifth Edition, ELSE- VIER Publication
 
 **Preserved official unit paragraph**
 
@@ -73,8 +72,7 @@ Derived reading outline. Source text split at semicolons, line breaks and senten
 - Central limit theorem, Large-Sample Confidence Intervals for a Population Mean, Confidence Intervals for Proportions, Small-Sample Confidence Intervals for a Population Mean, Confidence Intervals for the Difference Between Two Means, Confidence Intervals for the Difference Between Two Proportions, Small-Sample Confidence Intervals for the Difference Between Two Means, Confidence Intervals with Paired Data.
 - Case Studies: Assessing Customer Satisfaction Between Two Retail Chains 1.
 - Statistics for Engineers and Scientists, Fourth Edition, William Navidi, McGraw-Hill publications 2.
-- Rao G.
-- S., (2018), “Probability and Statistics for Science and Engineering”, 11th edition, Universities press publication – G Shankar Rao
+- Rao G. S., (2018), “Probability and Statistics for Science and Engineering”, 11th edition, Universities press publication – G Shankar Rao
 
 **Preserved official unit paragraph**
 
@@ -109,8 +107,7 @@ Derived reading outline. Source text split at semicolons, line breaks and senten
 - Statistical hypothesis, Null and Alternate hypothesis, test of hypothesis and significance, Type I and Type II errors, Level of Significance, Tests involving the Normal distribution, One-Tailed and Two- Tailed tests, P value.
 - Special tests of significance for large samples and small samples (F, chi- square, z, t- test) Case Studies: Effectiveness of a New Drug vs. Existing Drug 1.
 - Statistics for Engineers and Scientists, Fourth Edition, William Navidi, McGraw-Hill publications 2.
-- Rao G.
-- S., (2018), “Probability and Statistics for Science and Engineering”, 11th edition, Universities press publication – G Shankar Rao
+- Rao G. S., (2018), “Probability and Statistics for Science and Engineering”, 11th edition, Universities press publication – G Shankar Rao
 
 **Preserved official unit paragraph**
 
@@ -130,10 +127,7 @@ Derived reading outline. Source text split at semicolons, line breaks and senten
 - Single and multiple regression.
 - Case Studies: Impact of Advertising on Sales 1.
 - Statistics for Engineers and Scientists, Fourth Edition, William Navidi, McGraw-Hill publications 2.
-- Douglas C.
-- Montgomery, Elizabeth A.
-- Peck, G.
-- Geoffrey Vining, Introduction to Linear Regression Analysis, Wiley, 2012.
+- Douglas C. Montgomery, Elizabeth A. Peck, G. Geoffrey Vining, Introduction to Linear Regression Analysis, Wiley, 2012.
 
 **Preserved official unit paragraph**
 

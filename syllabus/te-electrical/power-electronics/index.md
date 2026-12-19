@@ -35,8 +35,7 @@ UNIT I
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
 - SCR – construction, static and dynamic characteristics, ratings and specifications, triggering circuits: R, RC and UJT.
-- Commutation techniques: Class C and Class D.
-- TRIAC – construction, four-quadrant operation (light dimmer).
+- Commutation techniques: Class C and Class D. TRIAC – construction, four-quadrant operation (light dimmer).
 - Transistor-based devices: MOSFET and IGBT – construction, working, static and dynamic characteristics.
 - Introduction to wide band gap devices: Silicon Carbide (SiC) and Gallium Nitride (GaN) – features and applications (descriptive).
 - Exemplars/Case Studies Design and analyze an RC triggering circuit for an SCR and study its effect on firing angle control.

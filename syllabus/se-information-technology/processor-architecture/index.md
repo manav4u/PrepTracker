@@ -83,8 +83,7 @@ UNIT IV
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- Interrupt: Interrupt Structure of PIC18F with SFR, PORTB change Interrupts, use of timers with interrupts CCP modes: Capture, Compare and PWM generation, DC Motor speed control with CCP, Block diagram of in-built ADC with Control registers, Sensor interfacing using ADC: All programs in embedded C.
-- Interfacing of LED, Interfacing 16X2 LCD and Key board, 7-segment display interfacing, Interfacing Relay & Buzzer.
+- Interrupt: Interrupt Structure of PIC18F with SFR, PORTB change Interrupts, use of timers with interrupts CCP modes: Capture, Compare and PWM generation, DC Motor speed control with CCP, Block diagram of in-built ADC with Control registers, Sensor interfacing using ADC: All programs in embedded C. Interfacing of LED, Interfacing 16X2 LCD and Key board, 7-segment display interfacing, Interfacing Relay & Buzzer.
 - Basics of Serial communication protocols: Study of RS232, I2C, SPI, UART, Serial communication programming using Embedded C.
 
 **Preserved official unit paragraph**

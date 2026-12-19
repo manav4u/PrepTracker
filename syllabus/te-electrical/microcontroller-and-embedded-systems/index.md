@@ -52,9 +52,7 @@ UNIT II
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- I/O port programming in C.
-- PIC 18 Timers with SFRs, Timer 0 details with Programing in C.
-- Delay programming (with and without Timer0).
+- I/O port programming in C. PIC 18 Timers with SFRs, Timer 0 details with Programing in C. Delay programming (with and without Timer0).
 - Interfacing of LCD (16x2) in 4-bit mode theory & interfacing diagram.
 - Exemplars/Case Studies Experimental study of LED/buzzer Interfacing with different ports
 
