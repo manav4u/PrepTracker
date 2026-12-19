@@ -4,7 +4,9 @@
 
 export function deriveOutline(text: string): string[] {
   return text
-    .split(/;\s*|\n+|(?<!\bvs\.)(?<!\be\.g\.)(?<!\bi\.e\.)(?<!\bet al\.)(?<=\.)\s+(?=[A-Z])/)
+    // A single capital letter before the full stop is an initial, not a sentence end: "M. K. Gandhi" is
+    // one line, not three.
+    .split(/;\s*|\n+|(?<!\bvs\.)(?<!\be\.g\.)(?<!\bi\.e\.)(?<!\bet al\.)(?<!\b[A-Z]\.)(?<=\.)\s+(?=[A-Z])/)
     .map(s => s.trim())
     .filter(Boolean);
 }
