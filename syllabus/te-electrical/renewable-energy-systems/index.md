@@ -85,10 +85,8 @@ UNIT IV
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- A.
-- Fuel Cells: Operating principles of Fuel Cell, Fuel and Oxidant Consumption, Fuel Cell System Characteristics, Introduction to Fuel Cell Technology and its type, application and limits.
-- B.
-- Storage systems: Hydrogen storage: Hydrogen production, relevant properties, Hydrogen as an Engine Fuel, methods of Hydrogen storage.
+- A. Fuel Cells: Operating principles of Fuel Cell, Fuel and Oxidant Consumption, Fuel Cell System Characteristics, Introduction to Fuel Cell Technology and its type, application and limits.
+- B. Storage systems: Hydrogen storage: Hydrogen production, relevant properties, Hydrogen as an Engine Fuel, methods of Hydrogen storage.
 - Batteries: Introduction to Batteries, Elements of Electro-Chemical Cell, Battery classification, Battery Parameters, Factors affecting battery performance.
 - Introduction to other storage technologies: pump storage, SMES, compressed air storage.
 - Exemplars/Case Studies Reference Books

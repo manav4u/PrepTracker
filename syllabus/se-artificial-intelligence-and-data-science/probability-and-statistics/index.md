@@ -57,8 +57,7 @@ UNIT II
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
 - Introduction to Statistics: Introduction, Origin and Development and scope of Statistics, Population and Sample, Sampling –Introduction, Types of Sampling, Purposive Sampling, Random Sampling, Simple Sampling, Stratified Sampling, Parameter and Statistic, Sampling Distribution Sampling With and Without Replacement, Population Parameters, Sample Statistics.
-- Introduction, Arithmetic Mean, Simple and weighted mean for raw data, Discrete frequency distribution, Continuous frequency distribution, Properties of A.M.,Merits & Demerits of A.M.
-- Median, Mode for raw data, Merits and demerits of Median and Mode.
+- Introduction, Arithmetic Mean, Simple and weighted mean for raw data, Discrete frequency distribution, Continuous frequency distribution, Properties of A.M.,Merits & Demerits of A.M. Median, Mode for raw data, Merits and demerits of Median and Mode.
 - Case Study : Create measures of central tendency for a real-life example dataset, such as the payroll dataset or titanic dataset.
 - Case study of sampling for any real-world problem like exit poll statistics
 

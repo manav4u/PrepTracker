@@ -34,8 +34,7 @@ UNIT I
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- Fundamentals of IC Engines: Heat Engine, Engine classification, Applications, I.C.
-- Engine construction - components and materials, Engine nomenclature, Valve timing diagram, Intake and exhaust system.
+- Fundamentals of IC Engines: Heat Engine, Engine classification, Applications, I.C. Engine construction - components and materials, Engine nomenclature, Valve timing diagram, Intake and exhaust system.
 - Fuel, Air and Actual Cycle: Air-standard cycles- Otto, Diesel & Dual Cycle (Derivation of Efficiencies & MEP), fuel air cycles, and actual cycles, Effects of variables on performance, various losses and Comparison of Air standard with Fuel and Actual cycle. (Numerical on Air-standard cycles)
 
 **Preserved official unit paragraph**

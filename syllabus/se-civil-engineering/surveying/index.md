@@ -34,8 +34,7 @@ UNIT I
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- Introduction, definition, object of survey, primary division of surveying, classification of surveys, uses of surveys, principles of surveying, units of measurement (linear and angular measure), scale and R.F.
-- Introduction to instruments required for measuring distance and marking of stations.
+- Introduction, definition, object of survey, primary division of surveying, classification of surveys, uses of surveys, principles of surveying, units of measurement (linear and angular measure), scale and R.F. Introduction to instruments required for measuring distance and marking of stations.
 - Direct ranging.
 - Survey stations, selection of stations, base line, check line, tie line and offsets.
 - Booking field notes, field work: equipment, reconnaissance, and reference sketches.
