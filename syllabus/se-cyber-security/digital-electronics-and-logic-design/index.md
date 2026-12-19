@@ -49,8 +49,10 @@ Derived reading outline. Source text split at semicolons, line breaks and senten
 - Binary Number System: Representation and conversions (decimal, binary, octal, hexadecimal).
 - Logic Levels and Gates: Introduction to digital signals, basic logic gates (AND, OR, NOT, NAND, NOR, XOR).
 - Boolean Algebra: Boolean expressions, laws and theorems, simplification (K-map, Quine-McCluskey method) Case Studies: Design of any real time application using k-Map as a minimization technique. 1.
-- M. Morris Mano, "Digital Design," Pearson. 2.
-- John F. Wakerly, "Digital Design: Principles and Practices," Pearson.
+- M.
+- Morris Mano, "Digital Design," Pearson. 2.
+- John F.
+- Wakerly, "Digital Design: Principles and Practices," Pearson.
 
 **Preserved official unit paragraph**
 
@@ -70,8 +72,10 @@ Derived reading outline. Source text split at semicolons, line breaks and senten
 - Design and Implementation: Adders (Half Adder, Full Adder), Subtractors, Multiplexers, Demultiplexers, Encoders, Decoders.
 - Applications: Arithmetic circuits, data routing, and logical operations in digital systems.
 - Case Studies: Combinational Logic Design of BCD to 7-segment display Controller 1.
-- M. Morris Mano, "Digital Design," Pearson. 2.
-- John F. Wakerly, "Digital Design: Principles and Practices," Pearson.
+- M.
+- Morris Mano, "Digital Design," Pearson. 2.
+- John F.
+- Wakerly, "Digital Design: Principles and Practices," Pearson.
 
 **Preserved official unit paragraph**
 
@@ -87,11 +91,14 @@ UNIT III
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- Basics of Flip-Flops: SR, JK, D, T. Design and Analysis of Sequential Circuits.
+- Basics of Flip-Flops: SR, JK, D, T.
+- Design and Analysis of Sequential Circuits.
 - Fundamental Concepts: Latch vs Flip-Flop.Sequential Circuit Design: Counters (Asynchronous and Synchronous), Registers, State Machine: Moore and Mealy Models.
 - Analysis and Design: State diagrams, state tables, and timing diagrams Case Studies: Design of vending machines. 1.
-- M. Morris Mano, "Digital Design," Pearson. 2.
-- John F. Wakerly, "Digital Design: Principles and Practices," Pearson.
+- M.
+- Morris Mano, "Digital Design," Pearson. 2.
+- John F.
+- Wakerly, "Digital Design: Principles and Practices," Pearson.
 
 **Preserved official unit paragraph**
 

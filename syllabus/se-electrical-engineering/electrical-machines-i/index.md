@@ -37,7 +37,8 @@ Derived reading outline. Source text split at semicolons, line breaks and senten
 - Single phase Transformer: Concept of ideal transformer.
 - Useful and leakage flux, its effects.
 - Resistance, leakage reactance and leakage impedance of transformer windings & their effects on voltage regulation and efficiency.
-- Exact and approximate equivalent circuits referred to L.V. and H. V. side of the transformer.
+- Exact and approximate equivalent circuits referred to L.V. and H.
+- V. side of the transformer.
 - Phasor diagrams for no-load and on- load conditions.
 - Efficiency and condition for maximum efficiency.
 - Concept of all day efficiency.

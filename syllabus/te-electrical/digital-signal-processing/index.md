@@ -34,7 +34,9 @@ UNIT I
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- Discrete-time and Digital signals, Basic sequences and sequence operations, Discrete time systems, Properties of D. T. Systems, Linear Time Invariant Systems, impulse response, linear convolution and its properties, properties of LTI systems: stability, causality, Periodic Sampling, Sampling Theorem, reconstruction of a band limited Signal, A to D conversion Process: Sampling, quantization and encoding.
+- Discrete-time and Digital signals, Basic sequences and sequence operations, Discrete time systems, Properties of D.
+- T.
+- Systems, Linear Time Invariant Systems, impulse response, linear convolution and its properties, properties of LTI systems: stability, causality, Periodic Sampling, Sampling Theorem, reconstruction of a band limited Signal, A to D conversion Process: Sampling, quantization and encoding.
 - Linear constant coefficient difference equations, Solution of difference equation using Z-transform.
 - Exemplars/Case Studies
 
@@ -52,7 +54,9 @@ UNIT II
 
 Derived reading outline. Source text split at semicolons, line breaks and sentence boundaries, not an official topic hierarchy.
 
-- Representation of Sequences by Fourier Transform, Symmetry properties of D. T., F. T. theorems: Linearity, time shifting, frequency shifting, time reversal, differentiation, convolution theorem, Frequency response analysis of first and second order system, steady state and transient response Exemplars/Case Studies
+- Representation of Sequences by Fourier Transform, Symmetry properties of D.
+- T., F.
+- T. theorems: Linearity, time shifting, frequency shifting, time reversal, differentiation, convolution theorem, Frequency response analysis of first and second order system, steady state and transient response Exemplars/Case Studies
 
 **Preserved official unit paragraph**
 
